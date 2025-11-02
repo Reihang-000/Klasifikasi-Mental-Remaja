@@ -7,7 +7,7 @@ model = joblib.load("mental.joblib")
 st.title("Klasifikasi Mental")
 st.markdown("Prediksi kesehatan mental berdasarkan usia dan kebiasaan harian")
 
-Jurusan = st.selectbox("Jurusan", ["Teknik_Mesin", "Akuntansi", "Multimedia", "Tata_Boga", "Perkantoran", "Teknik_Otomotif"])
+Jurusan = st.selectbox("Jurusan", ["Teknik Mesin", "Akuntansi", "Multimedia", "Tata Boga", "Perkantoran", "Teknik Otomotif"])
 Usia = st.slider("Usia", min_value=11, max_value=18, value=11)
 Jenis_Kelamin = st.radio("Jenis Kelamin", ["Laki-laki", "Perempuan"])
 Pendapatan_Keluarga = st.selectbox("Pendapatan Keluarga", ["Rendah", "Menengah", "Tinggi"])
@@ -29,3 +29,4 @@ if st.button("Prediksi", type="primary"):
 
 st.divider()
 st.caption("Dibuat dengan otak oleh Reihan Pratama")
+
